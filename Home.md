@@ -1,4 +1,4 @@
-# JavaScript 基础八章
+# JavaScript 基础八章 (Take down)
 ### 第一章_JavaScript初识
 ### 第二章_流程控制和函数
 ### 第三章_字符串和对象
